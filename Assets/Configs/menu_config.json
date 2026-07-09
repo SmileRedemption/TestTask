@@ -1,0 +1,50 @@
+{
+  "Header": "Games",
+  "Categories": [
+    {
+      "Id": "letters",
+      "Title": "Trace letters",
+      "IconKey": "shape_A",
+      "TaskVoiceKey": "audio/follow_letter",
+      "Levels": [
+        { "Id": 1, "ColorHex": "#E53935", "FigureKey": "figure_A" },
+        { "Id": 2, "ColorHex": "#FB8C00", "FigureKey": "figure_A" },
+        { "Id": 3, "ColorHex": "#FDD835", "FigureKey": "figure_A" },
+        { "Id": 4, "ColorHex": "#43A047", "FigureKey": "figure_A" },
+        { "Id": 5, "ColorHex": "#1E88E5", "FigureKey": "figure_A" },
+        { "Id": 6, "ColorHex": "#3949AB", "FigureKey": "figure_A" },
+        { "Id": 7, "ColorHex": "#8E24AA", "FigureKey": "figure_A" }
+      ]
+    },
+    {
+      "Id": "numbers",
+      "Title": "Trace numbers",
+      "IconKey": "shape_1",
+      "TaskVoiceKey": "audio/follow_number",
+      "Levels": [
+        { "Id": 1, "ColorHex": "#E53935", "FigureKey": "figure_1" },
+        { "Id": 2, "ColorHex": "#FB8C00", "FigureKey": "figure_1" },
+        { "Id": 3, "ColorHex": "#FDD835", "FigureKey": "figure_1" },
+        { "Id": 4, "ColorHex": "#43A047", "FigureKey": "figure_1" },
+        { "Id": 5, "ColorHex": "#1E88E5", "FigureKey": "figure_1" },
+        { "Id": 6, "ColorHex": "#3949AB", "FigureKey": "figure_1" },
+        { "Id": 7, "ColorHex": "#8E24AA", "FigureKey": "figure_1" }
+      ]
+    },
+    {
+      "Id": "shapes",
+      "Title": "Trace shapes",
+      "IconKey": "shape_circle",
+      "TaskVoiceKey": "audio/follow_number",
+      "Levels": [
+        { "Id": 1, "ColorHex": "#E53935", "FigureKey": "figure_O" },
+        { "Id": 2, "ColorHex": "#FB8C00", "FigureKey": "figure_O" },
+        { "Id": 3, "ColorHex": "#FDD835", "FigureKey": "figure_O" },
+        { "Id": 4, "ColorHex": "#43A047", "FigureKey": "figure_O" },
+        { "Id": 5, "ColorHex": "#1E88E5", "FigureKey": "figure_O" },
+        { "Id": 6, "ColorHex": "#3949AB", "FigureKey": "figure_O" },
+        { "Id": 7, "ColorHex": "#8E24AA", "FigureKey": "figure_O" }
+      ]
+    }
+  ]
+}

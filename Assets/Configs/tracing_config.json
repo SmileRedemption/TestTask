@@ -1,0 +1,19 @@
+{
+  "CorridorWidth": 1.8,
+  "AdvanceWindow": 1.2,
+  "CompletionTolerance": 0.35,
+  "TrailWidth": 1.7,
+  "MarkerSpacing": 0.9,
+  "MarkerSize": 0.35,
+  "StarSize": 1.0,
+  "RouteFadeDuration": 1.0,
+  "MarkerAppearInterval": 0.12,
+  "FigureHeight": 7.5,
+  "SilhouetteAlpha": 0.16,
+  "MascotSize": 1.9,
+  "FingerHintSize": 1.8,
+  "FingerHintSpeed": 3.0,
+  "IdleVoiceHintDelay": 7.0,
+  "IdleFingerHintDelay": 14.0,
+  "NextLevelDelay": 0.6
+}

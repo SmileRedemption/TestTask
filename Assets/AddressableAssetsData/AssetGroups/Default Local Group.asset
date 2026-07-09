@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_GUID: f70f3f97f9b8a42208e27eef000290fd
+  m_SerializeEntries:
+  - m_GUID: 14003746679e44248ade730540cdf3a4
+    m_Address: LoadingScene
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scenes
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 274d9be4584fc47f89316e2c6d9c8d3d
+    m_Address: audio/follow_letter
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameplayState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 49aae959e2fd64f2b82967edbbbb2eea
+    m_Address: shape_circle
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameHubState
+    - GameplayState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4c2644d856bcd4bdca6fd6a8d8423ea4
+    m_Address: audio/excellent
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameplayState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51f240f0a527649518a23bfd7cd84c43
+    m_Address: star
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameplayState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f2d77f522e1643efbe27e2cdb6a7c26
+    m_Address: shape_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameHubState
+    - GameplayState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c7d6371a858443eac700e9b61019464
+    m_Address: Gameplay
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scenes
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9bc9293165e004cdf9cc63085689cc57
+    m_Address: audio/awesome
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameplayState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1b2c3d4e5f6470a8b9c0d1e2f3a4b5c
+    m_Address: menu_config
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4db8e795e6d4f4bb3f68b125b1ac4c5
+    m_Address: tracing_config
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b50550de90916438692ada547ce3e848
+    m_Address: ui/menu_canvas
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameHubState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7a6c5d4e3f201928374655463728190
+    m_Address: MenuScene
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scenes
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1d2e3f405162738495a6b7c8d9e0f11
+    m_Address: ui/level_plate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameHubState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2d3e4f5a6b7481c9d0e1f2a3b4c5d6e
+    m_Address: ui/category_row
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameHubState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3440d75ba89a4ceaaf97dd303b857fe
+    m_Address: Assets/Art/Atlasses/MenuAtlas.spriteatlasv2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d8e9f0a1b2c3456789abcdef01234567
+    m_Address: figures_config
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Configs
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d957d0afacd0f4de7a59f7607899f73d
+    m_Address: audio/follow_number
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameplayState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb2c2936ab0d145d3be5454700d603a2
+    m_Address: shape_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameHubState
+    - GameplayState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee9ef43eba65140b1913c000abedb79c
+    m_Address: didi
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameplayState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fad9cb84978944d3a9c02f5b0ae99308
+    m_Address: audio/thats_good
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameplayState
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe10bbc35d30748b08419e0fd70fb7bd
+    m_Address: helper_finger
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - GameplayState
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 75c676fb4548d43f5a31e92194ce32f8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 7d0c41393d77d4e60afb0983737170c4, type: 2}
+    - {fileID: 11400000, guid: 232df6f5a3f564ab9a6aaef67d66d81c, type: 2}

@@ -1,0 +1,99 @@
+# ============================================================
+# Unity generated folders
+# ============================================================
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Asset Store tools
+[Aa]ssets/AssetStoreTools*
+
+# ============================================================
+# Unity generated files
+# ============================================================
+
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity crash reports
+sysinfo.txt
+
+# Unity temporary files
+*.tmp
+*.bak
+
+# ============================================================
+# Rider / JetBrains
+# ============================================================
+
+.idea/
+*.sln.iml
+
+# Rider user-specific settings
+*.DotSettings.user
+
+# ============================================================
+# Visual Studio / generated C# project files
+# ============================================================
+
+.vs/
+
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# ============================================================
+# macOS
+# ============================================================
+
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS resource forks
+._*
+
+# macOS filesystem metadata
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# ============================================================
+# Windows
+# ============================================================
+
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# ============================================================
+# Build artifacts
+# ============================================================
+
+*.apk
+*.aab
+*.unitypackage
+
+# ============================================================
+# IDE / editor temporary files
+# ============================================================
+
+*.swp
+*.swo
+*~
